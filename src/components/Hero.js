@@ -4,11 +4,7 @@ export default function Hero() {
       <h1>
         Hello, I'm <span>Isaac Rutto</span>
       </h1>
-      <p className="hero-sub">
-        Junior Frontend Developer — passionate about building simple, clean and
-        user-friendly websites.
-      </p>
-
+      <p>Junior Developer | Web Enthusiast | Problem Solver</p>
       <a
         className="hero-btn"
         href="https://github.com/Isaacrutto"
